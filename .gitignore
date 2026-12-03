@@ -1,0 +1,35 @@
+# Entornos, caché y distribuciones de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Ajustes locales y archivos temporales
+.env
+.env.*
+!.env.example
+!.env.sample
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+*.swp
+*~
+
+# Resultados generados por las prácticas nuevas
+/03-laboratorio-evolutivo/convergencia*.png
+/03-laboratorio-evolutivo/tablero*.png
+
+# Dependencias de herramientas web
+node_modules/
